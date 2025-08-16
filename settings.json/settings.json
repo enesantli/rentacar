@@ -1,0 +1,12 @@
+{
+  "php.validate.executablePath": "C:\\xampp\\php\\php.exe",
+  "[php]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode"
+  },
+  "files.autoSave": "onFocusChange",
+  "files.eol": "\r\n",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}

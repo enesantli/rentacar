@@ -1,0 +1,8 @@
+notepad composer.json
+{
+  "require": {
+    "dompdf/dompdf": "^2.0",
+    "ext-intl": "*",
+    "ext-mbstring": "*"
+  }
+}
